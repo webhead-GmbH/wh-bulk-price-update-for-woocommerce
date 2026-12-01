@@ -4,7 +4,7 @@ Tags: woocommerce, bulk price update, price adjustment, product management, sche
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.2
+Stable tag: 2.0.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -93,6 +93,9 @@ No, all features of this plugin are fully accessible for free. There is no pro v
 4. Settings
 
 == Changelog ==
+
+= 2.0.3 =
+* Tested with WordPress 7.1.5 and WooCommerce 11.3.1.
 
 = 2.0.2 =
 * Tested with WordPress 7.1.1 and WooCommerce 11.1.1.
